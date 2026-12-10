@@ -1,0 +1,15 @@
+build/
+out/
+*.user
+*.suo
+CMakeUserPresets.json
+
+# Local runtime
+profiles-local/
+calibration/
+*.log
+
+# OS noise
+Thumbs.db
+desktop.ini
+.DS_Store
