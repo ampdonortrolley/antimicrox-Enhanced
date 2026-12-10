@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: General help / presets
+    url: https://github.com/OWNER/antimicrox-Enhanced/discussions
+    about: Setup questions and preset sharing.
+  - name: Upstream AntiMicroX
+    url: https://github.com/AntiMicroX/antimicrox/issues
+    about: Bugs that reproduce on vanilla 3.4.1.
