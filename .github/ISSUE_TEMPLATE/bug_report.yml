@@ -1,0 +1,42 @@
+name: Bug report
+description: Profile switching, macros, gyro or latency misbehave
+title: "[Bug] "
+labels: ["bug", "needs-bench-log"]
+body:
+  - type: input
+    id: version
+    attributes:
+      label: App version
+      placeholder: 3.5.1
+    validations:
+      required: true
+  - type: input
+    id: pad
+    attributes:
+      label: Pad + connection
+    validations:
+      required: true
+  - type: dropdown
+    id: area
+    attributes:
+      label: Area
+      options: [Auto-apply, Gyro, Macro, Latency, Virtual output, UI, Installer]
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+    validations:
+      required: true
+  - type: textarea
+    id: bench
+    attributes:
+      label: Latency bench (for latency/virtual output issues)
+      description: Output of `antimicrox.exe --bench-latency --seconds 30`
+      render: text
+  - type: textarea
+    id: log
+    attributes:
+      label: Log file
+      render: text
