@@ -1,0 +1,29 @@
+name: Feature request
+description: Suggest a mapping, macro or device feature
+title: "[Feature] "
+labels: ["enhancement"]
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: What are you working around today?
+    validations:
+      required: true
+  - type: textarea
+    id: idea
+    attributes:
+      label: Proposed behaviour
+    validations:
+      required: true
+  - type: dropdown
+    id: area
+    attributes:
+      label: Area
+      options: [Gyro, Macro, Auto-apply, Device support, UI, CLI, Other]
+    validations:
+      required: true
+  - type: textarea
+    id: latency
+    attributes:
+      label: Latency impact
+      description: Anything in the input path must say what it costs per event.
