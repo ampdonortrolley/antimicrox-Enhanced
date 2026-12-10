@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="580" viewBox="0 0 960 580" font-family="Segoe UI, Inter, Arial, sans-serif">
+  <rect width="960" height="580" rx="12" fill="#0d0913"/>
+  <rect x="0.5" y="0.5" width="959" height="579" rx="12" fill="none" stroke="#2b1e39"/>
+  <rect width="960" height="42" rx="12" fill="#150e1e"/>
+  <rect y="30" width="960" height="12" fill="#150e1e"/>
+  <circle cx="22" cy="21" r="6" fill="#ff5f57"/><circle cx="44" cy="21" r="6" fill="#febc2e"/><circle cx="66" cy="21" r="6" fill="#28c840"/>
+  <text x="96" y="27" fill="#9b87ae" font-size="13">Macro recorder — “Combo / parry chain”</text>
+  <rect x="24" y="66" width="912" height="490" rx="10" fill="#160f20" stroke="#2b1e39"/>
+  <text x="48" y="102" fill="#efdbff" font-size="19" font-weight="700">Sequence editor</text>
+  <text x="48" y="124" fill="#6f5c81" font-size="12">Record on the pad, then drag steps. Timing is per-step and can be relative to the previous one.</text>
+  <g font-size="12">
+    <rect x="48" y="146" width="560" height="44" rx="8" fill="#1a1125" stroke="#3b2a4d"/>
+    <circle cx="72" cy="168" r="6" fill="#e879f9"/>
+    <text x="90" y="172" fill="#efdbff" font-weight="600">Press LB</text>
+    <text x="520" y="172" fill="#8f7aa3">hold 0 ms</text>
+    <rect x="48" y="198" width="560" height="44" rx="8" fill="#1a1125" stroke="#3b2a4d"/>
+    <circle cx="72" cy="220" r="6" fill="#8f7aa3"/>
+    <text x="90" y="224" fill="#cbb6db">Wait</text>
+    <text x="520" y="224" fill="#8f7aa3">180 ms</text>
+    <rect x="48" y="250" width="560" height="44" rx="8" fill="#1a1125" stroke="#3b2a4d"/>
+    <circle cx="72" cy="272" r="6" fill="#e879f9"/>
+    <text x="90" y="276" fill="#efdbff" font-weight="600">Tap X</text>
+    <text x="520" y="276" fill="#8f7aa3">hold 60 ms</text>
+    <rect x="48" y="302" width="560" height="44" rx="8" fill="#1a1125" stroke="#3b2a4d"/>
+    <circle cx="72" cy="324" r="6" fill="#8f7aa3"/>
+    <text x="90" y="328" fill="#cbb6db">Wait</text>
+    <text x="520" y="328" fill="#8f7aa3">120 ms</text>
+    <rect x="48" y="354" width="560" height="44" rx="8" fill="#1a1125" stroke="#3b2a4d"/>
+    <circle cx="72" cy="376" r="6" fill="#e879f9"/>
+    <text x="90" y="380" fill="#efdbff" font-weight="600">Tap R1</text>
+    <text x="520" y="380" fill="#8f7aa3">hold 90 ms</text>
+    <rect x="48" y="406" width="560" height="44" rx="8" fill="#22122f" stroke="#7e22ce"/>
+    <text x="66" y="434" fill="#f5d0fe" font-size="12" font-weight="600">+ Add step</text>
+  </g>
+  <rect x="48" y="462" width="560" height="76" rx="9" fill="#100b18" stroke="#2b1e39"/>
+  <text x="66" y="486" fill="#5d4a70" font-size="10.5" font-weight="700" letter-spacing="1.2">TIMELINE</text>
+  <g fill="#4a2b5e">
+    <rect x="66" y="496" width="40" height="14" rx="4"/><rect x="112" y="496" width="70" height="14" rx="4" fill="#7e22ce"/>
+    <rect x="188" y="496" width="46" height="14" rx="4"/><rect x="240" y="496" width="52" height="14" rx="4" fill="#7e22ce"/>
+    <rect x="298" y="496" width="60" height="14" rx="4"/>
+  </g>
+  <text x="66" y="528" fill="#8f7aa3" font-size="10.5">Total 450 ms · loop ×3 · cooldown 2 s</text>
+  <rect x="628" y="146" width="308" height="200" rx="10" fill="#100b18" stroke="#2b1e39"/>
+  <text x="648" y="172" fill="#5d4a70" font-size="10.5" font-weight="700" letter-spacing="1.2">TRIGGER</text>
+  <text x="648" y="196" fill="#efdbff" font-size="12.5">Button: R3 double-tap</text>
+  <text x="648" y="220" fill="#cbb6db" font-size="12">Mode: while held</text>
+  <text x="648" y="244" fill="#cbb6db" font-size="12">Interrupt: on release</text>
+  <text x="648" y="274" fill="#e879f9" font-size="12">Conflict check: R3 free in this profile</text>
+  <text x="648" y="300" fill="#8f7aa3" font-size="11">Recorded 12-10 · 5 steps · validated</text>
+  <text x="648" y="324" fill="#8f7aa3" font-size="11">Runs on raw input, 1 ms polling</text>
+  <rect x="628" y="362" width="308" height="176" rx="10" fill="#100b18" stroke="#2b1e39"/>
+  <text x="648" y="388" fill="#5d4a70" font-size="10.5" font-weight="700" letter-spacing="1.2">TEST</text>
+  <g font-family="Consolas, monospace" font-size="11" fill="#8f7aa3">
+    <text x="648" y="412">> step 1 LB................................................................ ok</text>
+    <text x="648" y="432">> step 2 wait 180 ms............................................. ok</text>
+    <text x="648" y="452">> step 3 X (60 ms)............................................... ok</text>
+    <text x="648" y="472" fill="#4ade80">> total drift +4 ms, no dropped events</text>
+  </g>
+  <rect x="648" y="490" width="130" height="30" rx="7" fill="#a855f7"/>
+  <text x="674" y="510" fill="#fff" font-size="12" font-weight="700">Run test</text>
+  <rect x="790" y="490" width="146" height="30" rx="7" fill="#1d1428" stroke="#3b2a4d"/>
+  <text x="812" y="510" fill="#cbb6db" font-size="12">Bind to profile</text>
+</svg>
